@@ -11,7 +11,7 @@ import InterviewHistory from './pages/InterviewHistory.jsx'
 import Pricing from './pages/Pricing.jsx'
 import InterviewReport from './pages/InterviewReport.jsx'
 
-export const ServerURL = "http://localhost:8000"
+export const ServerURL = "https://interviewiq-7gi3.onrender.com"
 function App() {
 
   const disPatch=useDispatch()
